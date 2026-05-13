@@ -6,9 +6,9 @@ Use this file when you need to map a candidate's background to the role.
 
 Convert resume history into three buckets:
 
-- `强证据`
-- `可迁移证据`
-- `风险点`
+- `strong evidence`
+- `transferable evidence`
+- `risk point`
 
 ## Mapping steps
 
@@ -52,11 +52,11 @@ Mark clearly when:
 
 For each key capability:
 
-- `JD能力`
-- `对应项目证据`
-- `为什么成立`
-- `哪里不成立`
-- `安全表达方式`
+- `JD capability`
+- `matching project evidence`
+- `why it holds`
+- `where it does not hold`
+- `safe framing`
 
 ## Common mistake
 
@@ -64,10 +64,10 @@ Do not force-fit every past project as “perfectly aligned.”
 
 Better to say:
 
-- “这段经历能证明方法论”
+- "This experience proves the method"
 
 than:
 
-- “这段经历和岗位完全一致”
+- "This experience is fully aligned with the role"
 
 when it clearly is not.

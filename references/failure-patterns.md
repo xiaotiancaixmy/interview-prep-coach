@@ -33,8 +33,8 @@ Fix:
 
 Symptoms:
 
-- says `参与`
-- says `我们做了`
+- says `participated in`
+- says `we did`
 - does not clarify judgment or decision role
 
 Fix:

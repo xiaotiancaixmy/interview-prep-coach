@@ -1,6 +1,7 @@
 # pm-interview-prep-coach
 
-[中文说明](./README.zh-CN.md)
+[![English](https://img.shields.io/badge/Language-English-blue)](./README.md)
+[![Chinese](https://img.shields.io/badge/Language-Chinese-red)](./README.zh-CN.md)
 
 A reusable Codex skill for structured product-manager interview preparation.
 
@@ -32,38 +33,42 @@ It is especially useful when the candidate has:
 - multiple projects but no clear interview narrative
 - adjacent experience that must be translated into transferable evidence
 - prior interview feedback that should be folded into the next prep round
+- a resume PDF that must be converted into readable interview input first
 
 ## Core workflow
 
 Default sequence:
 
-1. Judge what the JD is truly hiring for
-2. Translate the JD into concrete work
-3. Break down core capability requirements
-4. Map those requirements to candidate project evidence
-5. Mark strengths, risks, and gaps
-6. Generate a 1-minute self-introduction
-7. Generate the highest-probability question chain
-8. Generate reference answers
-9. Generate reverse questions
-10. Output interview-risk reminders
+1. Understand the candidate background first
+2. Judge what the JD is truly hiring for
+3. Translate the JD into concrete work
+4. Break down core capability requirements
+5. Judge whether the resume is helping or hurting
+6. Map those requirements to candidate project evidence
+7. Mark strengths, risks, and gaps
+8. Generate a 1-minute self-introduction
+9. Generate the highest-probability question chain
+10. Generate reference answers
+11. Generate reverse questions
+12. Output interview-risk reminders
 
 ## Output modes
 
 The skill supports these default output modes:
 
-- `岗位诊断版`
-- `面试小抄版`
-- `Mock问答版`
-- `复盘修正版`
+- `Resume Judgment`
+- `Role Diagnosis`
+- `Interview Cheat Sheet`
+- `Mock Q&A`
+- `Retrospective Revision`
 
 ## Example prompts
 
-- `帮我准备这个岗位面试`
-- `根据 JD 出一版 mock`
-- `把这份 JD 映射到我的项目经历`
-- `结合我之前复盘帮我准备`
-- `帮我做一版 1 分钟介绍 + 高概率追问`
+- `help me prepare for this PM interview`
+- `build a mock interview from this JD`
+- `map this JD to my project experience`
+- `use my prior interview retrospective`
+- `write a 1-minute PM intro with likely follow-ups`
 
 ## Repository structure
 
@@ -71,15 +76,29 @@ The skill supports these default output modes:
 pm-interview-prep-coach/
 ├── SKILL.md
 ├── README.md
+├── README.zh-CN.md
 ├── .gitignore
-└── references/
-    ├── jd-diagnosis.md
-    ├── project-evidence-mapping.md
-    ├── mock-question-design.md
-    ├── star-and-answer-structure.md
-    ├── reverse-questions.md
-    ├── failure-patterns.md
-    └── output-templates.md
+├── references/
+│   ├── candidate-background-intake.md
+│   ├── jd-diagnosis.md
+│   ├── project-evidence-mapping.md
+│   ├── mock-question-design.md
+│   ├── resume-judgment.md
+│   ├── star-and-answer-structure.md
+│   ├── reverse-questions.md
+│   ├── failure-patterns.md
+│   └── output-templates.md
+└── scripts/
+    └── extract_resume_pdf.py
+```
+
+## PDF resume support
+
+If the user provides a resume PDF, parse it first:
+
+```bash
+python scripts/extract_resume_pdf.py /path/to/resume.pdf
+python scripts/extract_resume_pdf.py /path/to/resume.pdf --json
 ```
 
 ## Design principles

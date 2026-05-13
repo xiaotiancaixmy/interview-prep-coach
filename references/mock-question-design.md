@@ -58,9 +58,9 @@ Use this stage to test role understanding and maturity.
 
 Default chain:
 
-1. `你为什么这么判断`
-2. `你怎么验证`
-3. `如果结果不好你怎么调整`
+1. `why did you make that judgment`
+2. `how did you validate it`
+3. `what would you change if the result was weak`
 
 This is the default pressure-test chain for PM roles.
 

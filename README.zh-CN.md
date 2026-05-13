@@ -1,6 +1,7 @@
 # pm-interview-prep-coach
 
-[English README](./README.md)
+[![English](https://img.shields.io/badge/Language-English-blue)](./README.md)
+[![Chinese](https://img.shields.io/badge/Language-Chinese-red)](./README.zh-CN.md)
 
 一个可复用的 Codex skill，用来做结构化的产品经理面试准备。
 
@@ -32,24 +33,28 @@
 - 项目很多，但没有清晰的面试主线
 - 经历是“相邻经验”，需要翻译成可迁移证据
 - 之前面试踩过坑，希望把旧复盘真正用到下一场准备里
+- 用户提供的是 PDF 简历，需要先转换成可读文本
 
 ## 核心工作流
 
 默认顺序：
 
-1. 判断 JD 真正在招什么人
-2. 把 JD 翻译成“这份工作具体要做什么”
-3. 拆岗位核心能力要求
-4. 映射到候选人的项目证据
-5. 标出强项、风险点和缺口
-6. 生成 1 分钟自我介绍
-7. 生成高概率问题链
-8. 生成参考回答
-9. 生成反问问题
-10. 输出面试风险提醒
+1. 先判断候选人背景和当前产品经理身份
+2. 判断 JD 真正在招什么人
+3. 把 JD 翻译成“这份工作具体要做什么”
+4. 拆岗位核心能力要求
+5. 判断这版简历是在加分还是减分
+6. 映射到候选人的项目证据
+7. 标出强项、风险点和缺口
+8. 生成 1 分钟自我介绍
+9. 生成高概率问题链
+10. 生成参考回答
+11. 生成反问问题
+12. 输出面试风险提醒
 
 ## 支持的输出模式
 
+- `简历判断版`
 - `岗位诊断版`
 - `面试小抄版`
 - `Mock问答版`
@@ -71,14 +76,27 @@ pm-interview-prep-coach/
 ├── README.md
 ├── README.zh-CN.md
 ├── .gitignore
-└── references/
-    ├── jd-diagnosis.md
-    ├── project-evidence-mapping.md
-    ├── mock-question-design.md
-    ├── star-and-answer-structure.md
-    ├── reverse-questions.md
-    ├── failure-patterns.md
-    └── output-templates.md
+├── references/
+│   ├── candidate-background-intake.md
+│   ├── jd-diagnosis.md
+│   ├── project-evidence-mapping.md
+│   ├── mock-question-design.md
+│   ├── resume-judgment.md
+│   ├── star-and-answer-structure.md
+│   ├── reverse-questions.md
+│   ├── failure-patterns.md
+│   └── output-templates.md
+└── scripts/
+    └── extract_resume_pdf.py
+```
+
+## PDF 简历支持
+
+如果用户给的是 PDF 简历，先解析，再做诊断：
+
+```bash
+python scripts/extract_resume_pdf.py /path/to/resume.pdf
+python scripts/extract_resume_pdf.py /path/to/resume.pdf --json
 ```
 
 ## 设计原则

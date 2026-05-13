@@ -40,7 +40,7 @@ For PM interviews, STAR is not enough unless it shows:
 
 Useful structure:
 
-`问题 -> 判断 -> 动作 -> 结果 -> 下次会怎么做`
+`problem -> judgment -> action -> result -> what you would change next time`
 
 ## Common mistakes
 

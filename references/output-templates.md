@@ -2,66 +2,88 @@
 
 Use these exact templates when the user asks for structured prep output.
 
-## 1. 岗位诊断版
+## 1. Resume Judgment
 
 ```md
-`岗位判断`
+`candidate background judgment`
 
-`这份工作具体要做什么`
+`resume judgment`
 
-`核心能力要求`
+`what the interviewer sees first`
 
-`主战场`
+`strongest support`
 
-`项目证据映射`
+`most likely doubt points`
 
-`主要风险点`
+`phrases to keep`
 
-`建议主打项目顺序`
+`phrases to rewrite`
+
+`project order recommendation`
+
+`best resume version for this role`
 ```
 
-## 2. 面试小抄版
+## 2. Role Diagnosis
 
 ```md
-`1分钟自我介绍`
+`role judgment`
 
-`最该主打的3个项目`
+`what this job actually does`
 
-`6-10个高频问题`
+`core capability requirements`
 
-`每题一句提醒`
+`main battlefield`
 
-`反问问题`
+`project evidence mapping`
 
-`底线提醒`
+`main risk points`
+
+`recommended project order`
 ```
 
-## 3. Mock问答版
+## 3. Interview Cheat Sheet
 
 ```md
-`真实提问顺序`
+`1-minute self-introduction`
 
-`问题`
+`3 projects to lead with`
 
-`参考回答`
+`6-10 high-probability questions`
 
-`面试官想听什么`
+`one-line reminder for each`
 
-`可能继续追问`
+`reverse questions`
+
+`bottom-line reminders`
 ```
 
-## 4. 复盘修正版
+## 4. Mock Q&A
 
 ```md
-`上次最容易重复的失分点`
+`realistic question order`
 
-`这次最危险的问题`
+`question`
 
-`应该怎么改答`
+`reference answer`
 
-`新的回答结构`
+`what the interviewer wants to hear`
 
-`不能再说的话`
+`likely follow-up`
+```
+
+## 5. Retrospective Revision
+
+```md
+`most repeatable past failure points`
+
+`most dangerous questions this time`
+
+`how the answer should change`
+
+`new answer structure`
+
+`what should not be said again`
 ```
 
 ## Missing-input preface
@@ -69,9 +91,9 @@ Use these exact templates when the user asks for structured prep output.
 When inputs are incomplete, prepend:
 
 ```md
-`缺失项`
+`missing inputs`
 
-`对准备质量的影响`
+`impact on prep quality`
 
-`当前可先做的版本`
+`what can be done now`
 ```
