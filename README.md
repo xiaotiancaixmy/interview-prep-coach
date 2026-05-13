@@ -52,6 +52,72 @@ It is especially useful when the candidate has:
 - prior interview feedback that should be folded into the next prep round
 - a resume PDF that must be converted into readable interview input first
 
+## Installation
+
+### Option 1: install as a local Codex skill
+
+Copy this repository into your local Codex skills directory:
+
+```bash
+mkdir -p ~/.codex/skills
+cp -R pm-interview-prep-coach ~/.codex/skills/
+```
+
+The final path should look like:
+
+```text
+~/.codex/skills/pm-interview-prep-coach/
+```
+
+### Option 2: clone directly into the skills directory
+
+```bash
+mkdir -p ~/.codex/skills
+cd ~/.codex/skills
+git clone https://github.com/xiaotiancaixmy/pm-interview-prep-coach.git
+```
+
+## How to use
+
+Typical usage flow:
+
+1. provide the JD
+2. provide the resume, experience summary, or resume PDF
+3. optionally provide a prior interview retrospective
+4. ask for one of the structured outputs:
+   - `Resume Judgment`
+   - `Role Diagnosis`
+   - `Interview Cheat Sheet`
+   - `Mock Q&A`
+   - `Retrospective Revision`
+
+Recommended usage sequence:
+
+1. run `Resume Judgment`
+2. run `Role Diagnosis`
+3. generate `Interview Cheat Sheet`
+4. generate `Mock Q&A`
+5. after the interview, generate `Retrospective Revision`
+
+## Trigger scenarios
+
+This skill should trigger when the user is already in a real interview-prep workflow and asks things like:
+
+- `help me prepare for this PM interview`
+- `build a mock interview from this JD`
+- `map this JD to my project experience`
+- `judge whether this resume version helps`
+- `use my prior interview retrospective`
+- `I have passed resume screening and need first-round prep`
+- `I finished the interview, help me review and improve`
+
+It is most appropriate when:
+
+- the user has already passed resume screening
+- a first-round interview is scheduled or just completed
+- the role is a PM role
+- the user needs structured, evidence-based preparation instead of generic interview tips
+
 ## Core workflow
 
 Default sequence:
