@@ -7,6 +7,23 @@ A reusable Codex skill for structured product-manager interview preparation.
 
 This skill is built for PM interview scenarios where a flat question bank is not enough. It first diagnoses what a JD is truly hiring for, translates that into concrete day-to-day work, maps the role to the candidate's project evidence, and then generates targeted interview-prep outputs.
 
+## Where it fits in the hiring funnel
+
+This skill is designed primarily for the stage **after the candidate has already passed resume screening**.
+
+Its strongest use case is:
+
+1. the candidate has passed the resume screen
+2. a first-round PM interview is scheduled
+3. the candidate needs targeted preparation based on the JD and resume
+4. the candidate completes the first-round interview
+5. the candidate writes a retrospective
+6. the next prep round is improved using that retrospective
+
+In short, this skill is built for the workflow:
+
+`resume-screen passed -> first-round prep -> first-round interview -> retrospective -> next-round improvement`
+
 ## What it helps with
 
 - role diagnosis
@@ -113,6 +130,7 @@ python scripts/extract_resume_pdf.py /path/to/resume.pdf --json
 
 This repository does **not** try to cover:
 
+- cold application strategy before resume screening
 - non-PM interview domains in depth
 - coding / algorithm interview prep
 - fabricated storytelling without candidate evidence
