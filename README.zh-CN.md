@@ -1,4 +1,4 @@
-# interview-prep-coach
+# pm-interview-prep-coach
 
 [English README](./README.md)
 
@@ -66,7 +66,7 @@
 ## 仓库结构
 
 ```text
-interview-prep-coach/
+pm-interview-prep-coach/
 ├── SKILL.md
 ├── README.md
 ├── README.zh-CN.md

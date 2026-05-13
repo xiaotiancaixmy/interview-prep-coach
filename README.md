@@ -1,4 +1,4 @@
-# interview-prep-coach
+# pm-interview-prep-coach
 
 [中文说明](./README.zh-CN.md)
 
@@ -68,7 +68,7 @@ The skill supports these default output modes:
 ## Repository structure
 
 ```text
-interview-prep-coach/
+pm-interview-prep-coach/
 ├── SKILL.md
 ├── README.md
 ├── .gitignore

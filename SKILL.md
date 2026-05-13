@@ -1,6 +1,6 @@
 ---
-name: interview-prep-coach
-description: Use when the user needs structured interview preparation for product-manager roles, especially AI product, growth, commercialization, platform, tool, SaaS, or international / overseas PM jobs. This skill first diagnoses what the JD is truly hiring for, translates it into concrete day-to-day work, maps it to the candidate's project evidence, identifies strengths and risks, and then generates targeted prep such as a 1-minute intro, high-probability questions, mock Q&A, reverse questions, and revision guidance from prior interview retrospectives.
+name: pm-interview-prep-coach
+description: Use when the user needs structured interview preparation for product-manager roles, especially AI product, growth, commercialization, platform, tool, SaaS, or international / overseas PM jobs. This skill is product-manager-specific: it first diagnoses what the JD is truly hiring for, translates it into concrete day-to-day PM work, maps it to the candidate's project evidence, identifies strengths and risks, and then generates targeted prep such as a 1-minute intro, high-probability questions, mock Q&A, reverse questions, and revision guidance from prior interview retrospectives.
 ---
 
 # Interview Prep Coach
