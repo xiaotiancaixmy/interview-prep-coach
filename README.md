@@ -1,5 +1,7 @@
 # interview-prep-coach
 
+[中文说明](./README.zh-CN.md)
+
 A reusable Codex skill for structured product-manager interview preparation.
 
 This skill is built for PM interview scenarios where a flat question bank is not enough. It first diagnoses what a JD is truly hiring for, translates that into concrete day-to-day work, maps the role to the candidate's project evidence, and then generates targeted interview-prep outputs.
